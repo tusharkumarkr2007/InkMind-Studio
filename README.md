@@ -4,7 +4,7 @@
 
 A fast, 100% client-side, single-file document reader and extended-margin ink annotation studio for PDF, DOCX, PPTX, TXT, and Markdown files.
 
-**Live Demo:** [https://tusharkumarkr2007.github.io/inkmind-studio/](https://tusharkumarkr2007.github.io/inkmind-studio/)
+**Live Demo:** [https://tusharkumarkr2007.github.io/inkmind-studio/](https://tusharkumarkr2007.github.io/InkMind-Studio/)
 **Author & Concept:** Tushar Kumar ([@tusharkumarkr2007](https://github.com/tusharkumarkr2007))
 
 ---
